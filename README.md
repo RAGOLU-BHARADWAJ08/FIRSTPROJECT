@@ -1,5 +1,2 @@
-# FIRSTPROJECT
-
-Isolated Atlas practice repository for a GitHub contribution workflow exercise.
-
-The Atlas candidate and review follow-up will be developed on `fix/atlas-incomplete-view`.
+The default view now shows unfinished tasks.
+Completed tasks are removed from the view.
